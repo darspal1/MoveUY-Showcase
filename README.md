@@ -1,4 +1,4 @@
-# 🚌 MoveUY — Plataforma Inteligente de Transporte Público en Tiempo Real
+# 🚌 MoveUY — Plataforma Inteligente de Transporte Público en Tiempo Real - Montevideo URUGUAY
 
 <p align="center">
   <img src="docs/logo.png" alt="MoveUY Logo" width="140" />
